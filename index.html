@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Склонение числительных — правило и тренажёр</title>
+<style>
+  :root { --green:#2e7d32; --red:#c62828; --bg:#f4f7f2; --ink:#1d2a1f; --card:#fff; --line:#d9e2d6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+  .wrap { max-width:820px; margin:0 auto; padding:20px 16px 60px; }
+  h1 { font-size:26px; margin:8px 0 4px; }
+  h2 { font-size:20px; margin:0 0 10px; }
+  .sub { color:#52645a; margin:0 0 18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin-bottom:16px; }
+  .step { display:flex; gap:12px; margin:10px 0; }
+  .num { flex:none; width:30px; height:30px; border-radius:50%; background:var(--green); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  table { border-collapse:collapse; width:100%; font-size:16px; }
+  th,td { border:1px solid var(--line); padding:6px 9px; text-align:left; }
+  th { background:#e8f0e5; }
+  td b, .r { color:var(--red); font-weight:700; }
+  .scroll { overflow-x:auto; }
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+  .tab { border:1px solid var(--green); background:#fff; color:var(--green); padding:8px 14px; border-radius:20px; cursor:pointer; font-size:15px; }
+  .tab.on { background:var(--green); color:#fff; }
+  .q { font-size:20px; margin:14px 0 6px; }
+  .q .n { background:#fff3cd; padding:1px 8px; border-radius:6px; font-weight:700; }
+  .hint { color:#52645a; font-size:15px; min-height:22px; }
+  input[type=text] { width:100%; font-size:20px; padding:10px 12px; border:2px solid var(--line); border-radius:10px; margin-top:8px; }
+  input[type=text].ok { border-color:var(--green); background:#e8f5e9; }
+  input[type=text].bad { border-color:var(--red); background:#ffebee; }
+  .btns { display:flex; gap:8px; margin-top:10px; flex-wrap:wrap; }
+  button.b { font-size:16px; padding:10px 18px; border-radius:10px; border:0; cursor:pointer; background:var(--green); color:#fff; }
+  button.b.sec { background:#fff; color:var(--green); border:1px solid var(--green); }
+  .fb { margin-top:10px; min-height:26px; font-size:17px; }
+  .score { color:#52645a; font-size:15px; margin-top:6px; }
+  .why { background:#f7faf5; border-left:4px solid var(--green); padding:8px 12px; margin-top:8px; border-radius:6px; font-size:16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Склонение числительных</h1>
+  <p class="sub">Минута на правило — потом тренировка. Ошибка здесь почти всегда одна: число оставляют в начальной форме.</p>
+
+  <div class="card">
+    <h2>Правило в три шага</h2>
+    <div class="step"><div class="num">1</div><div><b>Найди падеж.</b> Смотри на предлог и вопрос.<br>
+      <i>в … (где?)</i> → предложный · <i>с … (с кем?)</i> → творительный · <i>из, у, без, около … (чего?)</i> → родительный · <i>к … (чему?)</i> → дательный.</div></div>
+    <div class="step"><div class="num">2</div><div><b>Меняй каждое слово в числе.</b> <i>Пятьсот шестьдесят</i> — это два слова, значит и в «в пятистах шестидесяти» изменились оба. Цифры «560» читай как слова, слева направо, по одному.</div></div>
+    <div class="step"><div class="num">3</div><div><b>Сверься с окончаниями</b> (таблица ниже). Существительное после числа тоже ставь в нужном падеже: <i>в пятистах шестидесяти метрах</i>.</div></div>
+  </div>
+
+  <div class="card">
+    <h2>Что запомнить</h2>
+    <div class="scroll"><table>
+      <tr><th></th><th>5</th><th>50</th><th>500</th></tr>
+      <tr><td>И.</td><td>пять</td><td>пятьдесят</td><td>пятьсот</td></tr>
+      <tr><td>Р.</td><td>пят<b>и</b></td><td>пят<b>и</b>десят<b>и</b></td><td>пят<b>и</b>сот</td></tr>
+      <tr><td>Д.</td><td>пят<b>и</b></td><td>пят<b>и</b>десят<b>и</b></td><td>пят<b>и</b>ст<b>ам</b></td></tr>
+      <tr><td>В.</td><td>пять</td><td>пятьдесят</td><td>пятьсот</td></tr>
+      <tr><td>Т.</td><td>пят<b>ью</b></td><td>пят<b>ью</b>десят<b>ью</b></td><td>пят<b>ью</b>ст<b>ами</b></td></tr>
+      <tr><td>П.</td><td>о пят<b>и</b></td><td>о пят<b>и</b>десят<b>и</b></td><td>о пят<b>и</b>ст<b>ах</b></td></tr>
+    </table></div>
+    <p><b>Три опоры:</b></p>
+    <ul>
+      <li><b>5–20, 30 и 50–80</b> — в Р., Д., П. на конце <span class="r">-и</span> (пяти, двенадцати, тридцати, шестидесяти), в Т. — <span class="r">-ью</span> (пятью, шестьюдесятью). У 50–80 меняются обе половины: <i>пять-десят → пяти-десяти</i>.</li>
+      <li><b>40, 90, 100</b> — одна форма на все падежи, кроме И. и В.: <span class="r">сорока, девяноста, ста</span>.</li>
+      <li><b>Сотни:</b> «сот» меняется как «-сот / -стам / -стами / -стах»: <i>пятисот, пятистам, пятьюстами, о пятистах</i>. Для 200–400 первая часть своя: <i>двухсот, трёхсот, четырёхсот; двумстам, трёмстам, четырёмстам; двумястами, тремястами, четырьмястами; о двухстах</i>.</li>
+    </ul>
+    <p><b>Малые числа:</b> два — двух, двум, двумя, о двух · три — трёх, трём, тремя, о трёх · четыре — четырёх, четырём, четырьмя, о четырёх.</p>
+  </div>
+
+  <div class="card">
+    <h2>Тренажёр</h2>
+    <div class="tabs" id="tabs"></div>
+    <div class="q" id="q"></div>
+    <div class="hint" id="hint"></div>
+    <input type="text" id="inp" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Напиши число словами в нужной форме">
+    <div class="btns">
+      <button class="b" id="check">Проверить</button>
+      <button class="b sec" id="show">Показать ответ</button>
+      <button class="b sec" id="next">Дальше →</button>
+    </div>
+    <div class="fb" id="fb"></div>
+    <div class="score" id="score"></div>
+  </div>
+</div>
+
+<script>
+// Каждое задание: [предложение с {число}, цифры, подсказка про падеж, [допустимые ответы], пояснение]
+const LEVELS = [
+  { name: "1. Малые числа (2–40, 90, 100)", items: [
+    ["У меня нет {} карандашей.", "3", "у … нет (чего?) → родительный", ["трёх"], "Р.п. от «три» — трёх"],
+    ["Я рад {} подаркам.", "4", "рад (чему?) → дательный", ["четырём"], "Д.п. от «четыре» — четырём"],
+    ["Он пришёл с {} друзьями.", "2", "с (кем?) → творительный", ["двумя"], "Т.п. от «два» — двумя"],
+    ["Книги стоят на {} полках.", "11", "на (чём?) → предложный", ["одиннадцати"], "Р., Д., П. у 5–20 и 30 — на -и"],
+    ["Я справился с {} задачами.", "8", "с (чем?) → творительный", ["восемью", "восьмью"], "Т.п. у 5–20 и 30 — на -ью"],
+    ["Расскажи о {} разбойниках.", "40", "о (ком?) → предложный", ["сорока"], "40, 90, 100: в косвенных падежах -а"],
+    ["Осталось менее {} километров.", "90", "менее (чего?) → родительный", ["девяноста"], "девяносто → девяноста"],
+    ["Он собрал около {} грибов.", "100", "около (чего?) → родительный", ["ста"], "сто → ста"],
+    ["Мы гордимся {} победами.", "30", "гордимся (чем?) → творительный", ["тридцатью"], "30 — как «пять»: тридцатью"]
+  ]},
+  { name: "2. Десятки 50–80", items: [
+    ["У него нет {} рублей.", "50", "нет (чего?) → родительный", ["пятидесяти"], "Меняются обе части: пяти-десяти"],
+    ["Мы подошли к {} домам.", "60", "к (чему?) → дательный", ["шестидесяти"], "Д.п.: шести-десяти"],
+    ["Поговорим о {} книгах.", "70", "о (чём?) → предложный", ["семидесяти"], "П.п.: семи-десяти"],
+    ["Он расплатился {} рублями.", "80", "(чем?) → творительный", ["восемьюдесятью", "восьмьюдесятью"], "Т.п.: обе части на -ью"],
+    ["Сравни с {} баллами.", "50", "с (чем?) → творительный", ["пятьюдесятью"], "Т.п.: пятью-десятью"]
+  ]},
+  { name: "3. Сотни 200–900", items: [
+    ["В кассе нет {} рублей.", "200", "нет (чего?) → родительный", ["двухсот"], "двух-сот"],
+    ["Мы подошли к {} домам.", "300", "к (чему?) → дательный", ["трёмстам", "тремстам"], "трём-стам"],
+    ["Он расплатился {} рублями.", "400", "(чем?) → творительный", ["четырьмястами"], "четырьмя-стами"],
+    ["Мы говорили о {} людях.", "500", "о (ком?) → предложный", ["пятистах"], "пяти-стах"],
+    ["Дойти до {} метров.", "600", "до (чего?) → родительный", ["шестисот"], "шести-сот"],
+    ["В {} километрах отсюда.", "700", "в (чём?) → предложный", ["семистах"], "семи-стах"],
+    ["Он гордится {} учениками.", "800", "гордится (чем?) → творительный", ["восемьюстами", "восьмьюстами"], "восемью-стами"],
+    ["Около {} человек пришло.", "900", "около (чего?) → родительный", ["девятисот"], "девяти-сот"],
+    ["Дадим подарок {} детям.", "500", "(кому?) → дательный", ["пятистам"], "пяти-стам"]
+  ]},
+  { name: "4. Составные числа", items: [
+    ["Автомобиль остановился в {} метрах от гаража.", "560", "в (чём?) → предложный. Две части: 500 + 60", ["пятистах шестидесяти"], "в пяти-стах шести-десяти метрах"],
+    ["Бидон с {} литрами молока стоял в кузове.", "85", "с (чем?) → творительный. Две части: 80 + 5", ["восемьюдесятью пятью", "восьмьюдесятью пятью"], "с восемью-десятью пятью литрами"],
+    ["В {} сочинениях почти не было ошибок.", "53", "в (чём?) → предложный. 50 + 3", ["пятидесяти трёх", "пятидесяти трех"], "в пяти-десяти трёх сочинениях"],
+    ["Из {} лыж одна была с браком.", "62", "из (чего?) → родительный. 60 + 2", ["шестидесяти двух"], "из шести-десяти двух лыж"],
+    ["Мы подошли к {} домам.", "274", "к (чему?) → дательный. 200 + 70 + 4", ["двумстам семидесяти четырём"], "к двум-стам семи-десяти четырём"],
+    ["В кассе нет {} рублей.", "345", "нет (чего?) → родительный. 300 + 40 + 5", ["трёхсот сорока пяти", "трехсот сорока пяти"], "трёх-сот сорока пяти"],
+    ["Книга состоит из {} страниц.", "128", "из (чего?) → родительный. 100 + 20 + 8", ["ста двадцати восьми"], "ста двадцати восьми"],
+    ["Мы говорили о {} людях.", "937", "о (ком?) → предложный. 900 + 30 + 7", ["девятистах тридцати семи"], "девяти-стах тридцати семи"],
+    ["Он гордится {} учениками.", "459", "гордится (чем?) → творительный. 400 + 50 + 9", ["четырьмястами пятьюдесятью девятью"], "четырьмя-стами пятью-десятью девятью"]
+  ]}
+];
+
+let lvl = 0, idx = 0, stats = {};
+const $ = id => document.getElementById(id);
+const norm = s => s.toLowerCase().replace(/ё/g, "е").replace(/[^а-я ]/g, " ").replace(/\s+/g, " ").trim();
+
+function shuffle(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+let order = [];
+
+function setLevel(n){
+  lvl = n; idx = 0;
+  order = shuffle(LEVELS[n].items.map((_, i) => i));
+  stats[n] = stats[n] || {ok:0, tried:0};
+  document.querySelectorAll(".tab").forEach((t,i)=>t.classList.toggle("on", i===n));
+  render();
+}
+
+function cur(){ return LEVELS[lvl].items[order[idx]]; }
+
+function render(){
+  const [s, digits, hint] = cur();
+  $("q").innerHTML = s.replace("{}", '<span class="n">'+digits+'</span>');
+  $("hint").textContent = "Подсказка: " + hint;
+  const i = $("inp"); i.value = ""; i.className = ""; i.focus();
+  $("fb").innerHTML = "";
+  const st = stats[lvl];
+  $("score").textContent = "Задание " + (idx+1) + " из " + order.length + " · верно с первой попытки: " + st.ok;
+}
+
+function check(){
+  const [, , , answers, why] = cur();
+  const v = norm($("inp").value);
+  if(!v) return;
+  const good = answers.some(a => norm(a) === v);
+  const st = stats[lvl];
+  if(!cur().tried){ cur().tried = true; if(good) st.ok++; }
+  $("inp").className = good ? "ok" : "bad";
+  $("fb").innerHTML = good
+    ? '✅ Верно. <div class="why">' + why + '</div>'
+    : '❌ Пока не так. Проверь: меняется ли <b>каждое</b> слово числа? Попробуй ещё раз или нажми «Показать ответ».';
+  $("score").textContent = "Задание " + (idx+1) + " из " + order.length + " · верно с первой попытки: " + st.ok;
+}
+
+function show(){
+  const [, , , answers, why] = cur();
+  cur().tried = true;
+  $("fb").innerHTML = 'Ответ: <b>' + answers[0] + '</b><div class="why">' + why + '</div>';
+}
+
+function next(){
+  idx++;
+  if(idx >= order.length){
+    const st = stats[lvl];
+    $("q").textContent = "Уровень пройден 🎉";
+    $("hint").textContent = "";
+    $("fb").innerHTML = "Верно с первой попытки: " + st.ok + " из " + order.length + ". Выбери другой уровень или пройди этот ещё раз.";
+    LEVELS[lvl].items.forEach(it => delete it.tried);
+    stats[lvl] = {ok:0, tried:0};
+    idx = 0; order = shuffle(order);
+    $("inp").value = ""; $("inp").className = "";
+    $("score").textContent = "";
+    $("next").textContent = "Заново ↻";
+    $("next").onclick = () => { $("next").textContent = "Дальше →"; $("next").onclick = next; render(); };
+    return;
+  }
+  render();
+}
+
+LEVELS.forEach((l, i) => {
+  const b = document.createElement("button");
+  b.className = "tab"; b.textContent = l.name; b.onclick = () => setLevel(i);
+  $("tabs").appendChild(b);
+});
+$("check").onclick = check;
+$("show").onclick = show;
+$("next").onclick = next;
+$("inp").addEventListener("keydown", e => { if(e.key === "Enter") check(); });
+setLevel(0);
+</script>
+</body>
+</html>
